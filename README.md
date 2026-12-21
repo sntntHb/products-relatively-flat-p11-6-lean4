@@ -3,6 +3,7 @@
 [![Lean 4](https://img.shields.io/badge/Lean-v4.36.0-blue.svg)](https://lean-lang.org/)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Init--only-brightgreen.svg)](ProductsRelativelyFlat.lean)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Unsolved Science PR #5001](https://img.shields.io/badge/Unsolved%20Science-PR%20%235001-purple.svg)](https://github.com/Okidoki9903/unsolved-science/pull/5001)
 
 Machine-checked standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports) complete resolution of **Problem 11.6 (Products of Relatively Flat Modules for Non-Finitely Presented Test Modules)** from:
 
