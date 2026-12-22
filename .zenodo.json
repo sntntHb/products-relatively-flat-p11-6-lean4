@@ -1,0 +1,28 @@
+{
+  "title": "Characterization of Direct-Product Closure for Relatively Flat Modules (Lean 4)",
+  "description": "<p>This work completely resolves Problem 11.6 (p. 344) of R. J. Pandey and A. K. Pandey, <em>Purity in Module Theory and Its Relatives: A Survey of Foundations, Recent Advances and Open Problems</em>, <em>Scholars Journal of Physics, Mathematics and Statistics</em> 13(10) (2026), 331–349, DOI <code>10.36347/sjpms.2026.v13i10.002</code> (<code>FORM-20821</code>). For a class S of right R-modules not assumed finitely presented (e.g., all simple right modules), Problem 11.6 asks to characterize rings R over which F_S = {C : ∀ X ∈ S, Tor₁^R(X, C) = 0} is closed under arbitrary direct products.</p><p>Over any associative unital ring R, we prove F_S is closed under direct products iff for every X ∈ S and projective presentation 0 → K_X → P_X → X → 0, the syzygy K_X is F_S-Mittag-Leffler, equivalently satisfies uniform pp-stabilization on F_S (<code>tor1_prod_iff_syzygy_ML</code>, <code>tor1_prod_iff_uniform_PPStab</code>). We specialize this to cyclic and simple test modules (max-flat / s-flat modules, <code>cyclic_tor1_prod_iff</code>, <code>maxFlat_prod_iff</code>) and recover Chase's theorem when S consists of finitely presented modules (<code>fp_chase_recovery</code>). Two sharp separations show classical equivalences fail without finite presentation: over the dyadic monoid domain 𝔽₂[x^(D≥0)], every R^I is max-flat yet max-flat modules fail product closure (<code>monoidRing_sharp_separation</code>), while over B = ∏_(n ∈ ℕ) 𝔽₂, max-flat modules are product-closed despite B having a non-finitely-generated maximal ideal (<code>boolRing_maxFlat_closed_prod</code>).</p><p>All 8 audited main theorems are verified in <code>ProductsRelativelyFlat.lean</code> (6,041 lines), a standalone zero-import <code>Init</code>-only Lean 4 (v4.36.0) file with zero custom axioms, paired with <code>verify_all.py</code>. GitHub: https://github.com/sntntHb/products-relatively-flat-p11-6-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "module theory",
+    "relatively flat modules",
+    "Mittag-Leffler modules",
+    "Chase theorem",
+    "max-flat modules",
+    "homological algebra"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.36347/sjpms.2026.v13i10.002",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}

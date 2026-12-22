@@ -1,6 +1,6 @@
 # Products of Relatively Flat Modules for Non-Finitely Presented Test Modules (`FORM-20821`, Problem 11.6, Lean 4)
 
-[![Lean 4](https://img.shields.io/badge/Lean-v4.36.0-blue.svg)](https://lean-lang.org/)
+[![Lean 4](https://img.shields.io/badge/Lean-v4.36.0-blue.svg)](https://lean-lang.org/) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25543047.svg)](https://doi.org/10.5281/zenodo.25543047)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Init--only-brightgreen.svg)](ProductsRelativelyFlat.lean)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Unsolved Science PR #5001](https://img.shields.io/badge/Unsolved%20Science-PR%20%235001-purple.svg)](https://github.com/Okidoki9903/unsolved-science/pull/5001)
@@ -42,3 +42,9 @@ Let $R$ be an associative unital ring, $\mathcal{S}$ an arbitrary class of right
 lean ProductsRelativelyFlat.lean
 python3 verify_all.py
 ```
+
+## Citation
+
+- **Version DOI (`v1.0.0`):** [10.5281/zenodo.25543047](https://doi.org/10.5281/zenodo.25543047)
+- **Concept DOI (all versions):** [10.5281/zenodo.25543046](https://doi.org/10.5281/zenodo.25543046)
+- **Zenodo Record:** https://zenodo.org/record/25543047
